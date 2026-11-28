@@ -1,8 +1,4 @@
-- 👋 Hi, I’m terry marinas
-- 👀 I’m interested in Opensystem development
-- 🌱 I’m currently learning data science along with phyton and R programming
-- 💞️ I’m looking to collaborate on HIE
-- 📫 How to reach me terry.marinas@gmail.com or call me at 925-834-6579
+Hi, I’m Terry Marinas. I’m interested in open systems development. I completed a postgraduate program in data science. I’m looking to collaborate on building a single sign-on solution for users and agents to access authorized systems and data, along with an agent registry and connectivity to external applications to record transactions, processing, and outcomes.
 
 <!---
 terrymarinas/terrymarinas is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
